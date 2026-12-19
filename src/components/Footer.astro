@@ -1,5 +1,4 @@
 ---
-import NewsletterForm from './NewsletterForm.astro';
 const currentYear = new Date().getFullYear();
 ---
 
@@ -15,12 +14,6 @@ const currentYear = new Date().getFullYear();
       <a href="/submit/">Submit a Listing</a>
       <a href="/about/">About</a>
       <a href="https://github.com/momentmaker/templeofjoy" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-
-    <div class="footer-newsletter" id="newsletter-section">
-      <p class="footer-newsletter-label">Stay connected</p>
-      <p class="footer-newsletter-desc">Receive updates on new listings and community stories.</p>
-      <NewsletterForm />
     </div>
 
     <div class="footer-bottom">
@@ -39,7 +32,7 @@ const currentYear = new Date().getFullYear();
 
   .footer-inner {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: var(--space-2xl);
   }
 
@@ -73,17 +66,6 @@ const currentYear = new Date().getFullYear();
   .footer-links a:hover {
     opacity: 1;
     color: var(--color-cream);
-  }
-
-  .footer-newsletter-label {
-    font-family: var(--font-heading);
-    font-size: 1.1rem;
-    margin-bottom: var(--space-xs);
-  }
-
-  .footer-newsletter-desc {
-    font-size: 0.85rem;
-    opacity: 0.8;
   }
 
   .footer-bottom {

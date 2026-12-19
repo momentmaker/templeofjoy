@@ -24,7 +24,6 @@ The name carries a meaning: *temple* is the body, the vessel through which we se
 - **Site:** [Astro](https://astro.build) static site on GitHub Pages
 - **Submissions:** Cloudflare Worker at `submit.templeofjoy.org`
 - **Automation:** GitHub Actions creates PRs from submissions
-- **Newsletter:** [Listmonk](https://listmonk.app) via CF Worker proxy
 
 ## Development
 
